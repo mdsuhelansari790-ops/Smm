@@ -1,0 +1,7 @@
+div{
+  display: flex;
+  background-color: red;
+  justify-content: center;
+  height: 200px;
+  width: 200px;
+}
